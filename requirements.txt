@@ -1,4 +1,4 @@
-transformers==4.24.0
+transformers==5.0.0rc3
 datasets==2.10.1
 evaluate
 rouge_score
